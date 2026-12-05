@@ -6,10 +6,7 @@
 
 [Open Water Quality Prediction App](https://water-quality-prediction-analysis.streamlit.app/)
 
-- **GitHub Repository (Source Code & Dataset):** [https://github.com/dharmesh-gojiya/Water-Quality-Prediction](https://github.com/dharmesh-gojiya/Water-Quality-Prediction)
-- **Live Interactive App (Streamlit Community Cloud):** [https://water-quality-prediction-analysis.streamlit.app/](https://water-quality-prediction-analysis.streamlit.app/)
-
-Visitors can explore the complete Machine Learning notebook and dataset here on GitHub, or click the **Live Demo** link above to open the live Streamlit app and test water quality measurements directly in their browser.
+Click the link above to open the live Streamlit app and test water quality measurements directly in your browser.
 
 ## Project Overview
 This project develops a supervised Machine Learning classification system and an interactive Streamlit web application to predict whether a water sample matches **Potable (`1`)** or **Non-potable (`0`)** patterns based on nine physical and chemical water quality measurements.
